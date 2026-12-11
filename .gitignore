@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local data and credentials
+backend/portfolio.db
+.env
+.env.*
+!.env.example
+
+# Node and built frontend
+node_modules/
+frontend/dist/
